@@ -1,0 +1,71 @@
+# ===== Backend (Java / Spring) =====
+to-do-back/HELP.md
+to-do-back/target/
+to-do-back/.mvn/wrapper/maven-wrapper.jar
+to-do-back/!**/src/main/**/target/
+to-do-back/!**/src/test/**/target/
+
+### STS ###
+to-do-back/.apt_generated
+to-do-back/.classpath
+to-do-back/.factorypath
+to-do-back/.project
+to-do-back/.settings
+to-do-back/.springBeans
+to-do-back/.sts4-cache
+
+### IntelliJ IDEA ###
+to-do-back/.idea
+to-do-back/*.iws
+to-do-back/*.iml
+to-do-back/*.ipr
+
+### NetBeans ###
+to-do-back/nbproject/private/
+to-do-back/nbbuild/
+to-do-back/dist/
+to-do-back/nbdist/
+to-do-back/.nb-gradle/
+to-do-back/build/
+to-do-back/!**/src/main/**/build/
+to-do-back/!**/src/test/**/build/
+
+### VS Code ###
+to-do-back/.vscode/
+
+# Environment variables
+to-do-back/.env
+to-do-back/.env.*
+to-do-back/application-local.yml
+to-do-back/application-dev.yml
+
+# Logs
+to-do-back/logs/
+to-do-back/*.log
+
+
+# ===== Frontend (React) =====
+
+# Logs
+to-do-front/logs
+to-do-front/*.log
+to-do-front/npm-debug.log*
+to-do-front/yarn-debug.log*
+to-do-front/yarn-error.log*
+to-do-front/pnpm-debug.log*
+to-do-front/lerna-debug.log*
+to-do-front/node_modules
+to-do-front/dist
+to-do-front/dist-ssr
+to-do-front/*.local
+
+# Editor directories and files
+to-do-front/.vscode/*
+to-do-front/.vscode/extensions.json
+to-do-front/.idea
+to-do-front/.DS_Store
+to-do-front/*.suo
+to-do-front/*.ntvs*
+to-do-front/*.njsproj
+to-do-front/*.sln
+to-do-front/*.sw?
